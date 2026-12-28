@@ -1,0 +1,13 @@
+this action ["Ace Arsenal", [myAmmobox, true]] spawn ace_arsenal;
+
+this addAction ["<t color='#fb0000'>Receive treatment from medical facility</t>", {
+		player call ace_medical_fnc_fullheal; hint 'You have been fully healed'
+}, {}, 6, true, false, "", "true", 5, true];
+
+this addAction ["Get Medic Perms", {player setVariable["ace_medical_medicClass", 1, true] }, [], 1.5, true, true, "", "true", 5];
+this addAction ["Get Doctor Perms", {player setVariable["ace_medical_medicClass", 2, true] }, [], 1.5, true, true, "", "true", 5];
+this addAction ["Remove Medic Perms", {player setVariable["ace_medical_medicClass", 0, true] }, [], 1.5, true, true, "", "true", 5];
+
+this addAction ["Get Engineer Perms", {player setVariable["Ace_isEngineer", 1, true] }, [], 1.5, true, true, "", "true", 5];
+this addAction ["Get Advanced Engineer Perms", {player setVariable["Ace_isEngineer", 2, true] }, [], 1.5, true, true, "", "true", 5];
+this addAction ["Remove Engineer Perms", {player setVariable["Ace_isEngineer", 0, true] }, [], 1.5, true, true, "", "true", 5];
