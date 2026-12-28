@@ -1,0 +1,30 @@
+// Teleportation Script for the Cultist Hideout
+this addAction ["TELEPORT to Cultist Hideout",{  
+	params ["", "_caller"];
+	_caller setDir (getDir insidetele1);
+	_caller setPosASL (getPosASL insidetele1);
+}, nil, 1.5, true, true, "", "true", 5];
+
+// Teleportation to TP outside of the hideout
+this addAction ["TELEPORT to Outside",{  
+	params ["", "_caller"];
+	_caller setDir (getDir outsidetele1);
+	_caller setPosASL (getPosASL outsidetele1);
+}, nil, 1.5, true, true, "", "true", 5];
+
+// // // // // // // // // // // // // // // // // // // // // // //
+
+// TP to Chaos Operations
+this addAction ["TELEPORT to Chaos Operations", {  
+	params ["", "_caller"];
+	_caller setDir (getDir insidetele2);
+	_caller setPosASL (getPosASL insidetele2);
+}, nil, 1.5, true, true, "", "true", 5];
+
+// TP to Outside of Chaos Operations
+this addAction ["TELEPORT to Outside",{  
+	params ["", "_caller"];
+	_caller setDir (getDir outsidetele2);
+	_caller setPosASL (getPosASL outsidetele2);
+}, nil, 1.5, true, true, "", "true", 5];
+
