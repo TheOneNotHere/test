@@ -1,0 +1,143 @@
+this addAction      
+[  "Spawn Michera Dual Bolter",  
+ { 
+  if (surfaceIsWater position pad1) then  
+  { 
+    
+   _pad1 = getPosASL pad1;  
+   _dir = getDir pad1;  
+         _veh = createVehicle        
+          [     
+              "ML700_Chimera_Bolter",     
+              _pad1,     
+              [],     
+              0,     
+              "NONE"     
+          ];    
+         _veh setDir _dir;  
+      } 
+       else  
+     { 
+       
+      _pad1 = getPosATL pad1;  
+      _dir = getDir pad1;  
+         _veh = createVehicle        
+          [     
+              "ML700_Chimera_Bolter",     
+              _pad1,     
+              [],     
+              0,     
+              "NONE"     
+          ];    
+         _veh setDir _dir;  
+    }; 
+   }, nil, 1.5, true, true, "", "true", 5 
+]; 
+
+this addAction      
+[  "Spawn Taurox (Autocannon)",  
+ { 
+  if (surfaceIsWater position pad1) then  
+  { 
+    
+   _pad1 = getPosASL pad1;  
+   _dir = getDir pad1;  
+         _veh = createVehicle        
+          [     
+              "ML700_Taurox_Autocannon",     
+              _pad1,     
+              [],     
+              0,     
+              "NONE"     
+          ];    
+         _veh setDir _dir;  
+      } 
+       else  
+     { 
+       
+      _pad1 = getPosATL pad1;  
+      _dir = getDir pad1;  
+         _veh = createVehicle        
+          [     
+              "ML700_Taurox_Autocannon",     
+              _pad1,     
+              [],     
+              0,     
+              "NONE"     
+          ];    
+         _veh setDir _dir;  
+    }; 
+   }, nil, 1.5, true, true, "", "true", 5 
+]; 
+
+this addAction      
+[  "Spawn Valkyrie (Transport)",  
+ { 
+  if (surfaceIsWater position pad3) then  
+  { 
+    
+   _pad1 = getPosASL pad3;  
+   _dir = getDir pad3;  
+         _veh = createVehicle        
+          [     
+              "ML700_Valkyrie_Transport",     
+              _pad1,     
+              [],     
+              0,     
+              "NONE"     
+          ];    
+         _veh setDir _dir;  
+      } 
+       else  
+     { 
+       
+      _pad1 = getPosATL pad3;  
+      _dir = getDir pad3;  
+         _veh = createVehicle        
+          [     
+              "ML700_Valkyrie_Transport",     
+              _pad1,     
+              [],     
+              0,     
+              "NONE"     
+          ];    
+         _veh setDir _dir;  
+    }; 
+   }, nil, 1.5, true, true, "", "true", 5 
+]; 
+
+
+this addAction      
+[  "Spawn Valkyrie (Gunship) ",  
+ { 
+  if (surfaceIsWater position pad3) then  
+  { 
+    
+   _pad1 = getPosASL pad3;  
+   _dir = getDir pad3;  
+         _veh = createVehicle        
+          [     
+              "ML700_Valkyrie_Multilas",     
+              [],     
+              0,     
+              "NONE"     
+          ];    
+         _veh setDir _dir;  
+      } 
+       else  
+     { 
+       
+      _pad1 = getPosATL pad3;  
+      _dir = getDir pad3;  
+         _veh = createVehicle        
+          [     
+              "ML700_Valkyrie_Multilas",     
+              _pad1,     
+              [],     
+              0,     
+              "NONE"     
+          ];    
+         _veh setDir _dir;  
+    }; 
+   }, nil, 1.5, true, true, "", "true", 5 
+]; 
